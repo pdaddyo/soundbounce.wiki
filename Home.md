@@ -14,7 +14,6 @@ Thanks!
 
 Information  
 FAQ  
-Contact  
 Licensing  
 
 **Themes**
