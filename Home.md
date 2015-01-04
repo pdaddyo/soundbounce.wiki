@@ -12,15 +12,15 @@ Thanks!
 
 **General**
 
-Information  
-FAQ  
-Licensing  
+[[General Information|General Information]]  
+[[FAQ|FAQ]]  
+[[Licensing Information|Licensing Information]]  
 
 **Themes**
 
-What are themes?  
-Applying themes to Soundbounce  
-Theme Creation  
+[[What are themes?|What are themes?]]  
+[[Applying themes to Soundbounce|Applying themes to Soundbounce]]  
+[[Theme Creation|Theme Creation]]  
 
 **External links and connections**
 
@@ -34,6 +34,3 @@ Theme Creation
 *more to be added*
 
 ---
-
-
-
