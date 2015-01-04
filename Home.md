@@ -24,11 +24,12 @@ Theme Creation
 
 **External links and connections**
 
-Soundbounce
-Facebook  
-Twitter  
-Life after Soundrop  
-Liquifaction  
+[Soundbounce](http://soundbounce.org/)  
+[Facebook](https://www.facebook.com/soundbounce.org)  
+[Twitter](https://twitter.com/_SoundBounce_)  
+[Spotify](https://www.spotify.com)  
+[Life After Soundrop](https://www.facebook.com/groups/365440146967666/)  
+
 
 *more to be added*
 
