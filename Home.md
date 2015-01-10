@@ -31,6 +31,4 @@ Thanks!
 [Life After Soundrop](https://www.facebook.com/groups/365440146967666/)  
 
 
-*more to be added*
-
 ---
