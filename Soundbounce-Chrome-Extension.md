@@ -28,4 +28,4 @@ It's finally here - Soundbounce running in a browser.  Want to give this preview
 - Starring tracks does not work.
 - Seeking is unreliable (only affects the first track you play when joining a room)
 - Preview is unreliable
-
+- Missing your favourite themes? Try an extension like [Stylish](https://chrome.google.com/webstore/detail/stylish/fjnbnpbmkenffdnngjfgmeleoegfcffe) to add your themes back in.
