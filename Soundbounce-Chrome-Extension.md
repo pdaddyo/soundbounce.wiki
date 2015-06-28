@@ -24,6 +24,7 @@ It's finally here - Soundbounce running in a browser.  Want to give this preview
 
 
 **Caveats:**
+- This has only been tested on a couple of machines, your mileage may vary.
 - Both Spotify player and the Soundbounce tabs need to be left open.
 - Starring tracks does not work.
 - Seeking is unreliable (only affects the first track you play when joining a room)
