@@ -1,12 +1,8 @@
-# Chrome Extension (preview)
+# Chrome Extension 
 
 It's finally here - Soundbounce running in a browser.  Want to give this preview a try?  Steps to install:
 
-- Download the CRX file from here [app.soundbounce.org/downloads/soundbounce-chrome-extension.crx](http://app.soundbounce.org/downloads/soundbounce-chrome-extension.crx)
-- Open a new tab in Chrome and navigate to this special address:    **chrome://extensions**
-- **Drag and drop** the CRX file you downloaded earlier onto this Extensions page, and accept the request to install Soundbounce.  You should now see a Soundbounce icon like so:
-
-![](http://i.imgur.com/wNuHhQF.png)
+- Install the plugin via the Chrome Web Store: https://chrome.google.com/webstore/detail/apbdfongpgacifbamjfogfncjjhkaeih
 
 
 - In a new tab, login to [play.spotify.com](https://play.spotify.com)
