@@ -20,6 +20,7 @@ It's finally here - Soundbounce running in a browser.  Want to give this preview
 
 
 **Caveats:**
+- If play.spotify.com redirects to player.spotify.com, the extension will not work. I'm looking into this.
 - This has only been tested on a couple of machines, your mileage may vary.
 - Both Spotify player and the Soundbounce tabs need to be left open.
 - Starring tracks does not work.
