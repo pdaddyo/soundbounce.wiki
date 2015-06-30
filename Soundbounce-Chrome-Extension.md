@@ -17,6 +17,8 @@ It's finally here - Soundbounce running in a browser.  Want to give this preview
 
 ![](http://i.imgur.com/Eh1AejU.png)
 
+**Having trouble?**
+Check the issue list here:
 
 
 **Caveats:**
