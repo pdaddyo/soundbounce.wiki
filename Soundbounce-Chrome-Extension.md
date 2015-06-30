@@ -19,7 +19,7 @@ It's finally here - Soundbounce running in a browser.  Want to give this preview
 
 **Having trouble?**
 Check the issue list here:
-
+https://github.com/pdaddyo/soundbounce/labels/Chrome%20Extension
 
 **Caveats:**
 - If play.spotify.com redirects to player.spotify.com for you, the extension will not work. I'm looking into this.
