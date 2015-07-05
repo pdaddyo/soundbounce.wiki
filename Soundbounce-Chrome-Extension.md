@@ -23,10 +23,8 @@ Check the issue list here:
 https://github.com/pdaddyo/soundbounce/labels/Chrome%20Extension
 
 **Caveats:**
-- If play.spotify.com redirects to player.spotify.com for you, the extension will not work. I'm looking into this.
-- This has only been tested on a couple of machines, your mileage may vary.
 - Both Spotify player and the Soundbounce tabs need to be left open.
-- Starring tracks does not work.
+- Starring tracks does not work.  ** fixed - starring works in v0.4 **
 - Seeking is unreliable (only affects the first track you play when joining a room)
 - Preview is unreliable
 - Missing your favourite themes? Try an extension like [Stylish](https://chrome.google.com/webstore/detail/stylish/fjnbnpbmkenffdnngjfgmeleoegfcffe) to add your themes back in.
